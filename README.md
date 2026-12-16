@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**dharanidivya25-create/dharanidivya25-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Divya Dharani J
 
-Here are some ideas to get you started:
+Final-year B.Tech Bioinformatics student at SASTRA Deemed University (2023–2027).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Professional Experience
+
+Pharmaceutical Bioinformatics and Data Analysis Intern at CubeAI Solutions.
+
+Working on pharmaceutical software development, AI-assisted data capture, workflow automation and quality management systems.
+
+## Technical Skills
+
+- Python, HTML and CSS
+- PostgreSQL and SQLite
+- Git, GitHub and VS Code
+- Data Analytics and Machine Learning
+- Bioinformatics and Computational Drug Discovery
+
+## Academic Project
+
+**Predicting CCHFV Glycoprotein Inhibitors: A Machine Learning-Based QSAR Approach**
+
+## Professional Training
+
+AI Product Management — Vishlesan i-Hub, IIT Patna, in collaboration with Masai.
+
+## Areas of Interest
+
+Software Development | Artificial Intelligence | Data Analytics | Product Management | Pharmaceutical Technology
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/divya-dharani-jayaprakash-b23696300/)
+
+
